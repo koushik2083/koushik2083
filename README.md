@@ -1,43 +1,46 @@
 # Hi, I'm Koushik 👋
 
-**Python Automation & API Developer | Web Scraping, Bots & Data Pipelines**
+**Python Automation & Web Developer | Scraping, API Bots & Data Pipelines**
 
-I build fast, reliable Python scripts, real-time monitoring bots, and automated workflows that eliminate repetitive manual tasks. Based in India, available for fixed-price automation sprints and custom scripting.
+I build fast, reliable Python automation scripts, structured data pipelines, and responsive web applications that eliminate repetitive manual work. Available for fixed-price automation sprints, custom scrapers, and web development.
 
 ---
 
-### 🛠️ What I Build
-- **Real-Time Price & Inventory Trackers:** Lightweight JSON/API polling & Playwright scrapers with instant Telegram/Discord alerts.
-- **Custom Telegram & API Bots:** Scheduled cloud bots (GitHub Actions / Linux VPS) for notifications, arbitrage/odds monitoring, and webhook automation.
-- **Data Cleaning & SQL Pipelines:** Automated CSV/Excel deduplication, normalization, and Oracle SQL / relational database structuring.
-- **Responsive Single-Page Web Apps:** Fast, mobile-first landing pages and front-end interfaces (HTML, CSS, JavaScript).
+### 🛠️ Core Services
+- **Custom Web Scraping & Lead Extraction:** Automated extraction of e-commerce catalogs, real estate listings, and business directories into clean CSV/Excel/SQL datasets.
+- **API & Telegram Automation Bots:** Scheduled cloud bots (GitHub Actions / Linux VPS) for real-time monitoring, webhook alerts, and multi-API data syncing.
+- **Database & CSV Cleanup Pipelines:** Automated deduplication, schema normalization, and Oracle SQL / relational database workflows.
+- **Responsive Business Websites:** Clean, mobile-first single-page storefronts and landing pages built with HTML5, CSS3, and JavaScript.
 
 ---
 
 ### 🚀 Featured Projects
 
-#### 1. [Cloud Sneaker Price & Restock Tracker](https://github.com/koushik2083/mocha-price-tracker)
-- **Stack:** `Python` · `Requests` · `Regex` · `Telegram Bot API` · `GitHub Actions`
-- **What it does:** Queries live Shopify `.js`/`.json` variant endpoints and predictive search APIs across multiple Indian sneaker retailers every 15 minutes in the cloud, filtering by exact UK/US size and triggering instant Telegram deep-link alerts on price drops.
+#### 1. Multi-Source E-Commerce Catalog & Competitor Scraper
+- **Stack:** `Python` · `Requests` · `Playwright` · `Pandas` · `GitHub Actions`
+- **Overview:** Automated data extraction pipeline that collects product SKUs, variant pricing, and stock availability across retail storefronts, normalizes inconsistent fields, and exports deduplicated CSV/Excel reports on a scheduled cloud cron job.
 
-#### 2. Automated Promo & Odds Monitoring Bot
-- **Stack:** `Python` · `Playwright` · `GraphQL API` · `Telegram Bot API`
-- **What it does:** Polls GraphQL endpoints on a schedule, filters active promotions against custom profit thresholds, deduplicates seen events via JSON state tracking, and dispatches formatted strategy alerts to Telegram.
+#### 2. Automated Market & Odds Alert Engine
+- **Stack:** `Python` · `GraphQL / REST APIs` · `Telegram Bot API` · `JSON State Store`
+- **Overview:** Real-time polling engine that queries live GraphQL market endpoints, evaluates pricing spreads against configurable profit thresholds, prevents duplicate alerts via persistent state tracking, and delivers formatted execution alerts via Telegram.
 
-#### 3. Custom Apparel Storefront Landing Page
+#### 3. Enterprise SQL Data Normalization & Reporting Suite
+- **Stack:** `Oracle SQL` · `PL/SQL` · `Python`
+- **Overview:** Relational schema design, automated constraint validation, stored procedures, and trigger-based audit logging for employee, department, and project allocation datasets.
+
+#### 4. Modern Apparel Retail Landing Page
 - **Stack:** `HTML5` · `CSS3` · `JavaScript`
-- **What it does:** Designed and built a responsive, single-page retail showcase optimized for mobile conversion and direct customer inquiries.
+- **Overview:** Mobile-first, responsive single-page storefront built for a clothing brand, featuring clean product showcases, fast load times, and direct customer inquiry routing.
 
 ---
 
 ### 🧰 Tech Stack
-- **Languages:** Python, Java, SQL (Oracle SQL), HTML/CSS, JavaScript
-- **Automation & Scraping:** Requests, Playwright (Chromium), BeautifulSoup, REST & GraphQL APIs, Telegram Bot API
-- **Deployment & Tools:** GitHub Actions (Cron Workflows), Linux (Ubuntu / tmux), Git, Eclipse
+- **Languages:** Python, Java, SQL (Oracle SQL / PL/SQL), HTML5, CSS3, JavaScript
+- **Automation & Data:** Requests, Playwright, BeautifulSoup, Pandas, REST & GraphQL APIs, Telegram Bot API
+- **Infrastructure & Tools:** GitHub Actions, Linux (Ubuntu / tmux), Git, Eclipse
 
 ---
 
-### 📬 Work With Me
-Need a custom scraper, Telegram alert bot, or data cleanup script built in 24–48 hours?
+### 📬 Contact
+Looking for a custom scraper, Telegram alert bot, or data cleanup script?
 - **GitHub:** [@koushik2083](https://github.com/koushik2083)
-- **Email:** *(sripathikoushik2083@gmail.com)*
